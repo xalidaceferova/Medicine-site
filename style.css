@@ -1,0 +1,72 @@
+:root{
+    --mavi:#6bc1f1;
+}
+
+header{
+    background: url('img/headbg.jpg') center/cover;
+}
+ul{
+    list-style: none;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+}
+.bg-mavi{background-color: var(--mavi);}
+.text-mavi{color: var(--mavi);}
+.vh-50{height: 50vh;}
+#hekimbaba{
+    max-width: 440px;
+}
+#surger{
+    background: url('img/surger.jpg') center/cover;
+}
+#children{background: url('img/children.jpg') center/cover;}
+#surger:hover a{display: initial!important;}
+#children:hover a{display: initial!important;}
+#surger:hover{opacity: .5;}
+#children:hover{opacity: .5;}
+.card-img-top{
+    width: 60px;
+    height: 60px;
+}
+.laboratory{
+    max-width: 370px;
+    height: 300px;
+    object-fit: cover;
+}
+.carousel-item{
+    height: 60vh;
+}
+.carousel-indicators button{
+    width: 45px !important;
+    height: 45px !important;
+    border-radius: 50%;
+    border: none!important;
+}
+#profil{
+    background: url('img/slideimg.png') center/cover;
+}
+#profil2{
+    background: url('img/profil2.png') center/cover;
+}
+#profil3{
+    background: url('img/profil3.png') center/cover;
+}
+.carousel-indicators{margin: 0!important;}
+.carousel-caption{
+    margin-bottom: 10rem!important;
+}
+.carousel-control-next{
+    align-items: end!important;
+}
+.carousel-control-prev{
+     align-items: end!important;
+}
+.form-control{
+    max-width: 460px!important;
+    margin-bottom: 10px;
+}
+footer{
+    background-color: #072035;
+}
